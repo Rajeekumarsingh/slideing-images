@@ -1,1 +1,1 @@
-![images](./layout/slideing.png);
+![images](slideing.png);
